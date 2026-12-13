@@ -1,0 +1,45 @@
+{
+  "nothing": {
+    "dice": 0.025,
+    "iou": 0.025,
+    "pooled_dice": 0.0,
+    "pooled_iou": 0.0
+  },
+  "baseline": {
+    "dice": 0.32404019485891694,
+    "iou": 0.24352201673612242,
+    "pooled_dice": 0.41870089897816043,
+    "pooled_iou": 0.26478286031250814
+  },
+  "unet": {
+    "dice": 0.7503184557233504,
+    "iou": 0.6550162750045867,
+    "pooled_dice": 0.8404609172646149,
+    "pooled_iou": 0.7248232765746404
+  },
+  "unet_detail": {
+    "median_dice": 0.8558629081662386,
+    "zero": 9,
+    "below_0.5": 30,
+    "above_0.8": 123,
+    "no_wound_images": 5,
+    "no_wound_correct": 2,
+    "by_wound_size": [
+      {
+        "images": 65,
+        "max_wound_percent": 0.3910064697265625,
+        "mean_dice": 0.5966390963225875
+      },
+      {
+        "images": 65,
+        "max_wound_percent": 1.0906219482421875,
+        "mean_dice": 0.8070660086976255
+      },
+      {
+        "images": 65,
+        "max_wound_percent": 7.69195556640625,
+        "mean_dice": 0.874197835667019
+      }
+    ]
+  }
+}
